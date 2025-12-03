@@ -1,0 +1,5 @@
+{
+  "name": "Bas - Dhivehi Spell Checker",
+  "description": "A modern, AI-powered spell and grammar checker for the Dhivehi language using Gemini 3.",
+  "requestFramePermissions": []
+}
